@@ -79,7 +79,7 @@ This system effectively defends against:
 
 ## 🛠️ Build Instructions
 
-git clone https://github.com/YOUR_USERNAME/CEH-TrapOrbit-PUF.git
+git clone https://github.com/chenenhua/CEH-TrapOrbit-PUF.git
 cd CEH-TrapOrbit-PUF
 
 mkdir build
